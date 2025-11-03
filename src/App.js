@@ -10,6 +10,7 @@ function App() {
     const categories = useSelector((state) => state.joke.categories);
 
     const dispatch = useDispatch();
+    
 
     // Fetch categories when the component mounts
     useEffect(() => {
